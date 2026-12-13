@@ -1,8 +1,32 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/belowland-common.toml"
+hash = "06b33e0332b5a36eb64039abdea3a87ec05ae79905ec1fa679d07aa19dd58600"
+
+[[files]]
+file = "config/cave_dweller/server_config.toml"
+hash = "e9c287642a9185d82e2922878e2319d22f9a4c000db3ae279a333478a304973a"
+
+[[files]]
 file = "config/defaultoptions/options.txt"
 hash = "9a31512bcc468d9cb00fdaae7a546d61a6156ec770e03014ad441eaa6e7c87d0"
+
+[[files]]
+file = "config/imposter.toml"
+hash = "16a1018061b806908288046dd034b8bf390e42d611cd560b36b4e6358eae6fad"
+
+[[files]]
+file = "config/knocker.toml"
+hash = "b363323ec628641a01838ab1faeb1e7784c3c2aa57274ea71fe3daf26111ae9f"
+
+[[files]]
+file = "config/obsessed_configurations.toml"
+hash = "da5a4ade1db69c85a900c3fe38227f32134e169efbb1fd1b128f743fb004fccb"
+
+[[files]]
+file = "config/serversidehorror.json"
+hash = "cdb918e7b901b6cd49c71fcb09d5a610289165ba85e9fd9ffbdf792d30303998"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
