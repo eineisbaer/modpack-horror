@@ -15,6 +15,11 @@ hash = "716d930feff599bf9ce732e05979fbae8025dc8a3c13ccf4f1cb207a70883bc6"
 metafile = true
 
 [[files]]
+file = "mods/arphex.pw.toml"
+hash = "5910ad81781005349d675950dea904a71be3a324b9f1c944b5ef6097ba176f1d"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "a680f13dea4ffe89f04607877ea30ed670097500ca16ecbfaa72af8b4f547ea7"
 metafile = true
@@ -37,6 +42,11 @@ metafile = true
 [[files]]
 file = "mods/default-options.pw.toml"
 hash = "a6967d761dde867ccc1af53dc9f4e530eb9917a9cb21d0fc15708e8cd2c0f2ba"
+metafile = true
+
+[[files]]
+file = "mods/deimos.pw.toml"
+hash = "8a2a79da7f690b71caf3aa170e76b3eef6e698282c86494af82e278ad10e6cfa"
 metafile = true
 
 [[files]]
@@ -100,6 +110,11 @@ hash = "6bc414cc0f2d4c078fe83f384d786343f701f371d657c5279b5b0df1595804bd"
 metafile = true
 
 [[files]]
+file = "mods/obsessed.pw.toml"
+hash = "726b7a7106719ffef0a749df4762a459a5b84d164881bcece532e14900a1225c"
+metafile = true
+
+[[files]]
 file = "mods/outln.frombelowland.pw.toml"
 hash = "15b5a99341e10ad5bfb06608c07f466139df46655900446449ca3ca56365302a"
 metafile = true
@@ -107,6 +122,11 @@ metafile = true
 [[files]]
 file = "mods/pf-neoforge.pw.toml"
 hash = "1ef7ce6d5fe6e584914680f5463508996f0dd1c2bdbc051b8b3b050c85e134ff"
+metafile = true
+
+[[files]]
+file = "mods/server-side-horror.pw.toml"
+hash = "429e571792c1d98a1b790a9bdfcea58b90ad84a8faa20ce975acc67731a5a00b"
 metafile = true
 
 [[files]]
@@ -152,6 +172,11 @@ metafile = true
 [[files]]
 file = "mods/villagerstradingplus.pw.toml"
 hash = "a15e0c1dbfe367ca9997c3464024960f2d38010d227aed65c33dc874c2b3e2d8"
+metafile = true
+
+[[files]]
+file = "mods/weeping-angels.pw.toml"
+hash = "4116a5becf909907414cbd1a5028af67ee4fa5e35d92c8a8353ffedf726f2e68"
 metafile = true
 
 [[files]]

@@ -1,0 +1,13 @@
+name = "Server-Side Horror"
+filename = "serversidehorror-1.21.1-neoforge-5.3.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/RJ4U0qmn/versions/wrxSyXa5/serversidehorror-1.21.1-neoforge-5.3.jar"
+hash-format = "sha512"
+hash = "bb52f99eb24465e16757d1a35f9957b7a376f0a36ba691c29cbaf2a6058e5ab4707327c2a53ac32ea6201009f03cb6b9060bf5b4c376711414d138fab66d490f"
+
+[update]
+[update.modrinth]
+mod-id = "RJ4U0qmn"
+version = "wrxSyXa5"
