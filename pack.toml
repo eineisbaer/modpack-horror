@@ -1,0 +1,13 @@
+name = "Winter 2026 Horror"
+author = "lars"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "3b23c3aa4934c5f50e9f8238e16622b939ac5ff373ca9d7de2eadad23b05da10"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

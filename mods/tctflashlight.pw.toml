@@ -1,0 +1,13 @@
+name = "Flashlight"
+filename = "flashlight-5.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/E2PCVLL5/versions/tr8Jmqua/flashlight-5.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "b084dd4ae232d1efea3f4a0637db5bd6766024de39fd2a18c45a42a5f9f7aa039873bf0b0b6828d27fcc7c15ade3a4c7e766870aa9678dabec649d0e474c8969"
+
+[update]
+[update.modrinth]
+mod-id = "E2PCVLL5"
+version = "tr8Jmqua"

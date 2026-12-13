@@ -1,0 +1,13 @@
+name = "Spooky Doors"
+filename = "spookydoors-neoforge-1.21.1-21.1.15.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/j5axkwld/versions/5D0R1tMH/spookydoors-neoforge-1.21.1-21.1.15.jar"
+hash-format = "sha512"
+hash = "0c434b52eb6c6d33a5591aed31a3345f01ece97011a0e5d550effbecdd43b87bedab1da08209361cd88cb7e6ac2aa2ee6cd911bc2c4b20160ae78899c76d6554"
+
+[update]
+[update.modrinth]
+mod-id = "j5axkwld"
+version = "5D0R1tMH"

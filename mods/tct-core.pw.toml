@@ -1,0 +1,13 @@
+name = "TCT Core"
+filename = "tctcore-2.3-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MlsBPB9a/versions/NluYcYa2/tctcore-2.3-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "1dcbf1d943f4ed03d5c8054bc4fa25f38f41756d36e7e84274d8508f62006a307174b3eb551e713990409cae7baa972637834ca55827b3cf577e4164e0cd1a96"
+
+[update]
+[update.modrinth]
+mod-id = "MlsBPB9a"
+version = "NluYcYa2"

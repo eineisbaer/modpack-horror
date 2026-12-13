@@ -1,0 +1,13 @@
+name = "outln.frombelowland"
+filename = "belowland-0.2.5.6-neo.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/34yoGR5W/versions/wH8jNfpp/belowland-0.2.5.6-neo.jar"
+hash-format = "sha512"
+hash = "f0a7e1dcc63007db06a52ec04a453d484171e38a2ce8016688c1e4d37e8b8bb20316e6b70e2d4904683d1e839ddf507709d35da946f33fa63ade8baa6c3e1f5b"
+
+[update]
+[update.modrinth]
+mod-id = "34yoGR5W"
+version = "wH8jNfpp"
