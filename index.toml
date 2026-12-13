@@ -5,6 +5,10 @@ file = "config/defaultoptions/options.txt"
 hash = "9a31512bcc468d9cb00fdaae7a546d61a6156ec770e03014ad441eaa6e7c87d0"
 
 [[files]]
+file = "config/voicechat/voicechat-server.properties"
+hash = "c49ee516dbf32707c33c4ec363cf3fc8135a74fd77d563ea70877c8092e99b64"
+
+[[files]]
 file = "mods/ambientsounds.pw.toml"
 hash = "b159116b52fcdcbf28f805f7200e7dab8a66e6e9c8f87c0d0f1cc7cb693aed34"
 metafile = true
@@ -75,6 +79,11 @@ hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
 metafile = true
 
 [[files]]
+file = "mods/imposter-horror.pw.toml"
+hash = "dbb2255fd672cde6acca24e0ddfe7ab443346eb3e198477073bf3166ad034243"
+metafile = true
+
+[[files]]
 file = "mods/jade.pw.toml"
 hash = "0a63a47d6ca498aa5b8af8304d397f0a2a9d3d911d48e71a1b949ed9df5e14ab"
 metafile = true
@@ -130,8 +139,13 @@ hash = "429e571792c1d98a1b790a9bdfcea58b90ad84a8faa20ce975acc67731a5a00b"
 metafile = true
 
 [[files]]
-file = "mods/sound-physics-remastered.pw.toml"
-hash = "80335521d4200bbbb0506da57e75e77811f55d39c6e23a0f53e7f6ca03e814e7"
+file = "mods/simple-voice-chat.pw.toml"
+hash = "0072e26c15b5e885df169cfe7ae8268cf73d47da68b59de05c55fb1e1062e51a"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-perfected.pw.toml"
+hash = "5395482e6ebba78c02b26f32ecc0dad476be3edb9e8e89b047c9712276034ce8"
 metafile = true
 
 [[files]]
@@ -187,6 +201,11 @@ metafile = true
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"
 hash = "3a8e91aecdb602039ba1f7445bbf6b64cc5a46344339a3ffaf3b2e3eb2f5bcbc"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "539f362e9e192cf3b2813e0dfdfc51a5e6814129c6e82a9733842529beea6242"
 metafile = true
 
 [[files]]
